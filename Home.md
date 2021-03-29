@@ -15,7 +15,7 @@
 * [Обеспокоенности](https://github.com/Neko-Monika/JY-FAQs-RU/wiki/Обеспокоенности)
 * [Вопросы касательно установки, сохранения и настройки](https://github.com/Neko-Monika/JY-FAQs-RU/wiki/Вопросы-касательно-установки,-сохранения-и-настройки)
 * [Известные проблемы](https://github.com/Neko-Monika/JY-FAQs-RU/wiki/Известные-проблемы)
-* Сообщение об ошибках
+* [Сообщение об ошибках](https://github.com/Neko-Monika/JY-FAQs-RU/wiki/Сообщение-об-ошибках)
 * Известные баги
     * Откройте раздел Ошибок на GitLab и выберите тег "BUGS", чтобы увидеть список относительно новых ошибок: https://gitlab.com/JustYuriDevTeam/just-yuri/issues?label_name%5B%5D=BUG
 * Общие предложения
